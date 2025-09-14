@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: var(--font-inter); /* Set the default font for the app */
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Define CSS variables for fonts */
+:root {
+  --font-inter: 'Inter', sans-serif;
+  /* Updated to use the new font variable */
+  --font-playfair: 'Playfair Display', serif;
+}
+
+/* Apply the default font to the body */
+body {
+  font-family: var(--font-inter);
+}
+
+/* Custom class for the new logo font */
+.font-logo {
+  font-family: var(--font-playfair);
+}
+
+/* Class for the stylish logo text gradient */
+.logo-text-gradient {
+  background: linear-gradient(145deg, #dfcf72, #e7bb4d, #eed492);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 1px 1px 3px rgba(242, 246, 121, 0.4);
+}
+
+
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
